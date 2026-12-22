@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Xeno-CI/box-build@v1
+      - uses: xenobox-dev/box-build@v1
         with:
           account: YOUR_ORG
           command: test
@@ -37,7 +37,7 @@ jobs:
 
 ## Versions
 
-`@v1` is a moving tag that only gets backward-compatible changes; pin a full commit SHA (`Xeno-CI/box-build@<sha>`) if you want an exact build. Each release pins one box CLI version and checks its sha256 before running it.
+`@v1` is a moving tag that only gets backward-compatible changes; pin a full commit SHA (`xenobox-dev/box-build@<sha>`) if you want an exact build. Each release pins one box CLI version and checks its sha256 before running it.
 
 ## Inputs
 
